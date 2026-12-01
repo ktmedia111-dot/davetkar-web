@@ -15,8 +15,9 @@ World: calm luxury in the venue's own colours. Ivory paper like the white chande
 
 ## Composition
 - A 12-column grid; photos are offset rather than stacked in rows of cards; thin rules separate facts.
-- One authored motion: the hero photo settles from a blur, then the hero copy rises. Hovers are subtle (lift, slow zoom). Animation is off when the visitor prefers reduced motion.
+- Intro: on the first visit in a session, "davetkar" is written in Allura on ivory (an outline drawn left to right, then filled), then fades out. A CSS fallback hides it after 4.6 s. It is skipped when the visitor prefers reduced motion.
+- The hero is a crossfading slideshow of four venue photos (hall, bow corner, henna stage, decor), with a detail line and progress bars that change with it; it pauses when off screen or in a hidden tab. Hovers are subtle (lift, slow zoom). Animation is off when the visitor prefers reduced motion.
 - Every action leads to WhatsApp. On phones a dock stays at the bottom and hides while the booking form is on screen.
 
 ## Imagery
-Only real Davetkar photos, taken from @davetkarevent (KT Media, Gökay Toksoy). Each large photo shows the hall, the terrace or a night held at the venue. There are no cake or after-party photos yet, so those are mentioned in text only.
+Only real Davetkar photos, mostly KT Media's shoots at the venue (from @ktmediatr and @davetkarevent); the henna photos come from @davetkarevent. The user asked for no photographer credit on the page and no Gökay Toksoy photos. Each large photo shows the hall, the terrace or a night held at the venue. There are no cake or after-party photos yet, so those are mentioned in text only.

@@ -14,11 +14,16 @@
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="images/salon-avizeler.jpg" as="image">
 <link rel="stylesheet" href="styles.css">
+<script>try{if(sessionStorage.getItem("dkIntro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("no-intro")}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EventVenue","name":"Davetkar Event & More","description":"Mekân dahil organizasyon: kız isteme, söz, nişan, kına, doğum günü, after party.","address":{"@type":"PostalAddress","streetAddress":"MyVia 414","addressLocality":"Bornova","addressRegion":"İzmir","addressCountry":"TR"},"telephone":"+905057924683","sameAs":["https://www.instagram.com/davetkarevent/"]}
 </script>
 </head>
 <body>
+<div class="intro-splash" id="splash" aria-hidden="true">
+  <svg viewBox="0 0 600 220"><text x="300" y="150" text-anchor="middle">davetkar</text></svg>
+  <span class="splash-sub">Event &amp; More</span>
+</div>
 <a class="skip" href="#rezervasyon">Rezervasyon formuna geç</a>
 
 <header class="top" id="top">
@@ -38,12 +43,24 @@
 
 <main>
   <section class="hero" aria-labelledby="hero-title">
-    <figure class="hero-media">
-      <img src="images/salon-avizeler.jpg" alt="Davetkar salonu: kristal avizeler altında beyaz sandalyeler ve uzun davet masası" width="1350" height="1800" fetchpriority="high">
-    </figure>
+    <div class="hero-media" id="slides">
+      <figure class="slide is-on" data-title="Kristal avizeli salon" data-text="Beyaz, ışıklı ve zamansız; uzun davet masaları ve avizeler altında."><img src="images/salon-avizeler.jpg" alt="Davetkar salonu: kristal avizeler altında beyaz sandalyeler ve uzun davet masası" width="1350" height="1800" fetchpriority="high"></figure>
+      <figure class="slide" data-title="Fiyonklu nişan köşesi" data-text="Beyaz fiyonk fon, avize ve sandalyelerle ilk dans için hazır sahne."><img src="images/kt-salon-dans.jpg" alt="Fiyonklu beyaz fon önünde dans eden nişanlı çift" width="1413" height="1800" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="slide" data-title="Kına gecesi sahnesi" data-text="Bordo kadife perde, kırmızı güller ve gelin koltuğu."><img src="images/kina-fon.jpg" alt="Bordo kadife perde ve kırmızı güllerle kurulmuş kına sahnesinde gelin" width="1800" height="1200" loading="lazy" style="object-position:50% 45%"></figure>
+      <figure class="slide" data-title="Dekor ve karşılama" data-text="Çiçek aranjmanları, karşılama masası ve temanıza göre hazırlanan arka fon."><img src="images/salon-masa.jpg" alt="Çiçek aranjmanlı karşılama masası ve kristal avizeli salon" width="1350" height="1800" loading="lazy" style="object-position:50% 45%"></figure>
+    </div>
     <div class="hero-copy">
       <h1 id="hero-title">Bu geceyi <em>konuşulacak</em> bir anıya dönüştürelim.</h1>
       <p class="hero-lede">Bornova MyVia&nbsp;414’te mekân dahil organizasyon: kız isteme, söz, nişan, kına, doğum günü ve after party. <strong>2027 rezervasyonları açıldı.</strong></p>
+      <div class="hero-detail" aria-live="off">
+        <div class="hero-detail-text"><b id="slide-title">Kristal avizeli salon</b><span id="slide-text">Beyaz, ışıklı ve zamansız; uzun davet masaları ve avizeler altında.</span></div>
+        <div class="dots" role="group" aria-label="Mekân görselleri">
+          <button type="button" class="dot is-on" aria-label="Kristal avizeli salon" aria-pressed="true"><i></i></button>
+          <button type="button" class="dot" aria-label="Fiyonklu nişan köşesi" aria-pressed="false"><i></i></button>
+          <button type="button" class="dot" aria-label="Kına gecesi sahnesi" aria-pressed="false"><i></i></button>
+          <button type="button" class="dot" aria-label="Dekor ve karşılama" aria-pressed="false"><i></i></button>
+        </div>
+      </div>
       <div class="hero-actions">
         <a class="btn btn-light" href="#" data-wa="Merhaba, Davetkar'da bir organizasyon için tarih sormak istiyorum.">
           <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>WhatsApp’tan tarih sor
@@ -58,8 +75,8 @@
       <h2 id="mekan-title">Şıklık, eğlence ve kusursuz organizasyon <em>tek bir çatı altında.</em></h2>
       <p>Kristal avizeli beyaz salonumuzda masadan dekora, pastadan dış çekime kadar gecenizin her ayrıntısını birlikte planlıyoruz. Siz yalnızca misafirlerinizi ağırlayın.</p>
     </div>
-    <figure class="intro-a"><img src="images/salon-masa.jpg" alt="Çiçek aranjmanlı karşılama masası ve kristal avizeli salon" loading="lazy" width="1350" height="1800"></figure>
-    <figure class="intro-b"><img src="images/salon-aynalar.jpg" alt="Yaldızlı ayna çerçeveli beyaz duvar önünde bir çift" loading="lazy" width="1395" height="1800"></figure>
+    <figure class="intro-a"><img src="images/kt-teras-kadeh.jpg" alt="Açılır–kapanır terasta kadeh kaldıran nişanlı çift" loading="lazy" width="1600" height="1800"></figure>
+    <figure class="intro-b"><img src="images/kt-fiyonk-cift.jpg" alt="Fiyonklu beyaz fon önünde el sallayan nişanlı çift" loading="lazy" width="1441" height="1800"></figure>
     <ul class="facts" aria-label="Mekânın olanakları">
       <li><span>Kristal avizeli salon</span><small>Beyaz, ışıklı, zamansız</small></li>
       <li><span>Açılır–kapanır teras</span><small>Yaz kış açık havaya kapı</small></li>
@@ -82,16 +99,16 @@
         </a>
       </div>
       <figure class="henna-a"><img src="images/kina-duvak.jpg" alt="Kına gecesinde damadın gelinin kırmızı duvağını açtığı an" loading="lazy" width="1012" height="1800"></figure>
-      <figure class="henna-b"><img src="images/kina-gelin.jpg" alt="Kırmızı kına elbisesiyle gelin, bordo perde ve çiçekler önünde" loading="lazy" width="1013" height="1800"></figure>
+      <figure class="henna-b"><img src="images/kina-cift.jpg" alt="Kına gecesinde bordo fon önünde el ele çift" loading="lazy" width="1012" height="1800"></figure>
     </div>
   </section>
 
   <section class="nights" aria-label="Diğer geceler">
     <article class="night">
-      <figure><img src="images/nisan-cicekler.jpg" alt="Çiçeklerle süslenmiş isimli arka fon önünde nişanlı çift" loading="lazy" width="1350" height="1800"></figure>
+      <figure><img src="images/kt-salon-sarilma.jpg" alt="Avizeli salonda fiyonklu fon önünde sarılan nişanlı çift" loading="lazy" width="1299" height="1800"></figure>
       <div class="night-text">
         <h2>Nişan ve söz</h2>
-        <p>Çiftin isimleriyle hazırlanan arka fon, çiçek aranjmanları ve ışıl ışıl bir salon. “Evet”in fotoğrafı burada çekilir.</p>
+        <p>Fiyonklu beyaz fon, kristal avizeler ve ışıl ışıl bir salon. Yüzükler takılır, ilk dans edilir; “evet”in fotoğrafı burada çekilir.</p>
         <a class="link" href="#" data-wa="Merhaba, Davetkar'da nişan / söz için tarih sormak istiyorum.">Nişan için tarih sor</a>
       </div>
     </article>
@@ -118,14 +135,13 @@
       <a class="link" href="https://www.instagram.com/davetkarevent/" target="_blank" rel="noopener">Instagram’da daha fazlası</a>
     </div>
     <div class="gallery-grid">
-      <figure class="g1"><img src="images/teras-yuruyus.jpg" alt="MyVia 414 terasında el ele yürüyen çift, siyah beyaz" loading="lazy" width="1350" height="1800"></figure>
-      <figure class="g2"><img src="images/nisan-logo.jpg" alt="Davetkar logolu duvar önünde gelin" loading="lazy" width="1350" height="1800"></figure>
-      <figure class="g3"><img src="images/kina-cift.jpg" alt="Kına gecesinde bordo fon önünde çift" loading="lazy" width="1013" height="1800"></figure>
-      <figure class="g4"><img src="images/salon-dans.jpg" alt="Avizeli salonda dans eden gelin ve damat" loading="lazy" width="1350" height="1800"></figure>
-      <figure class="g5"><img src="images/teras-cift.jpg" alt="Terasta birbirine sarılan çift" loading="lazy" width="1440" height="1800"></figure>
-      <figure class="g6"><img src="images/nisan-cift.jpg" alt="İsimli beyaz fon önünde gülümseyen çift" loading="lazy" width="1013" height="1800"></figure>
+      <figure class="g1"><img src="images/kt-logo-gelin.jpg" alt="Davetkar logolu duvar önünde gülümseyen gelin" loading="lazy" width="1440" height="1800"></figure>
+      <figure class="g2"><img src="images/salon-masa.jpg" alt="Çiçek aranjmanlı karşılama masası ve avizeli salon" loading="lazy" width="1350" height="1800"></figure>
+      <figure class="g3"><img src="images/kina-gelin.jpg" alt="Bordo kadife fon önünde kına elbisesiyle gelin" loading="lazy" width="1013" height="1800"></figure>
+      <figure class="g4"><img src="images/kt-salon-dans.jpg" alt="Fiyonklu fon önünde dans eden çift" loading="lazy" width="1413" height="1800"></figure>
+      <figure class="g5"><img src="images/nisan-logo.jpg" alt="Davetkar logolu duvar önünde gelin" loading="lazy" width="1350" height="1800"></figure>
+      <figure class="g6"><img src="images/salon-avizeler.jpg" alt="Kristal avizeli Davetkar salonu" loading="lazy" width="1350" height="1800"></figure>
     </div>
-    <p class="credit">Fotoğraf ve video: <a href="https://www.instagram.com/ktmediatr/" target="_blank" rel="noopener">KT Media</a> ve <a href="https://www.instagram.com/gokaytoksoy/" target="_blank" rel="noopener">Gökay Toksoy</a>. KT Media ile mekâna özel çekim avantajları için bize sorun.</p>
   </section>
 
   <section class="booking" id="rezervasyon" aria-labelledby="rez-title">

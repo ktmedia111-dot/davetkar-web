@@ -62,4 +62,63 @@
   onScroll();
 
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // İlk açılış: "davetkar" el yazısıyla yazılır, sonra kaybolur (oturumda bir kez)
+  var root = document.documentElement;
+  var splash = document.getElementById('splash');
+  if (splash && !root.classList.contains('no-intro')) {
+    root.classList.add('splashing');
+    var started = false;
+    var start = function () {
+      if (started) return; started = true;
+      splash.classList.add('go');
+      setTimeout(function () {
+        splash.classList.add('out');
+        root.classList.remove('splashing');
+        if (window.__dkPlay) window.__dkPlay();
+        try { sessionStorage.setItem('dkIntro', '1'); } catch (e) {}
+        setTimeout(function () { splash.remove(); }, 1000);
+      }, 2900);
+    };
+    if (document.fonts && document.fonts.load) document.fonts.load('170px Allura').then(start, start);
+    setTimeout(start, 1200);
+  } else if (splash) { splash.remove(); }
+
+  // Açılış slaytları: mekân görseli ve detay yazısı birlikte değişir
+  var hero = document.querySelector('.hero');
+  var slides = [].slice.call(document.querySelectorAll('#slides .slide'));
+  var dots = [].slice.call(document.querySelectorAll('.dots .dot'));
+  var titleEl = document.getElementById('slide-title');
+  var textEl = document.getElementById('slide-text');
+  var detail = document.querySelector('.hero-detail-text');
+  var SLIDE_MS = 6500, cur = 0, timer = null;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  hero.style.setProperty('--slide-ms', SLIDE_MS + 'ms');
+  var show = function (n) {
+    if (n === cur) return;
+    var next = slides[n].querySelector('img'); if (next.loading === 'lazy') next.loading = 'eager';
+    slides[cur].classList.remove('is-on'); slides[n].classList.add('is-on');
+    dots.forEach(function (d, i) {
+      d.classList.toggle('is-on', i === n); d.classList.toggle('is-done', i < n);
+      d.setAttribute('aria-pressed', i === n ? 'true' : 'false');
+      if (i === n) { var b = d.querySelector('i'); b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; }
+    });
+    detail.classList.add('swap');
+    setTimeout(function () {
+      titleEl.textContent = slides[n].dataset.title; textEl.textContent = slides[n].dataset.text;
+      detail.classList.remove('swap');
+    }, 380);
+    cur = n;
+  };
+  var tick = function () { show((cur + 1) % slides.length); };
+  var play = function () { if (reduced || root.classList.contains('splashing')) { hero.classList.add('paused'); return; } clearInterval(timer); timer = setInterval(tick, SLIDE_MS); hero.classList.remove('paused'); };
+  var pause = function () { clearInterval(timer); hero.classList.add('paused'); };
+  window.__dkPlay = function () { var b = dots[cur].querySelector('i'); b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; play(); };
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { show(i); play(); }); });
+  // ikinci görseli önceden yükle
+  setTimeout(function () { slides.forEach(function (s) { var im = s.querySelector('img'); if (im.loading === 'lazy') im.loading = 'eager'; }); }, 2500);
+  document.addEventListener('visibilitychange', function () { document.hidden ? pause() : play(); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { es[0].isIntersecting ? play() : pause(); }).observe(hero);
+  else play();
+  if (reduced) dots.forEach(function (d) { d.classList.remove('is-on'); });
 })();
