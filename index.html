@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="styles.css">
 <script>try{if(sessionStorage.getItem("dkIntro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("no-intro")}catch(e){}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EventVenue","name":"Davetkar Event & More","description":"Mekân dahil organizasyon: kız isteme, söz, nişan, kına, doğum günü, after party.","address":{"@type":"PostalAddress","streetAddress":"MyVia 414","addressLocality":"Bornova","addressRegion":"İzmir","addressCountry":"TR"},"telephone":"+905057924683","sameAs":["https://www.instagram.com/davetkarevent/"]}
+{"@context":"https://schema.org","@type":"EventVenue","name":"Davetkar Event & More","description":"Mekân dahil organizasyon: kız isteme, söz, nişan, kına, doğum günü, after party.","address":{"@type":"PostalAddress","streetAddress":"MyVia 414","addressLocality":"Bornova","addressRegion":"İzmir","addressCountry":"TR"},"telephone":"+905057924683","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Açılır–kapanır teras","value":true},{"@type":"LocationFeatureSpecification","name":"Kapalı otopark","value":true}],"sameAs":["https://www.instagram.com/davetkarevent/"]}
 </script>
 </head>
 <body>
@@ -30,6 +30,8 @@
   <nav class="nav" aria-label="Ana menü">
     <a href="#mekan">Mekân</a>
     <a href="#geceler">Geceler</a>
+    <a href="#konseptler">Konseptler</a>
+    <a href="#paketler">Paketler</a>
   </nav>
   <a class="mark" href="#top" aria-label="Davetkar Event and More, başa dön">
     <span class="mark-script">davetkar</span>
@@ -37,9 +39,25 @@
   </a>
   <nav class="nav nav-end" aria-label="İletişim">
     <a href="#galeri">Galeri</a>
+    <a href="#sss">SSS</a>
     <a href="#rezervasyon" class="nav-cta">Rezervasyon</a>
   </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" id="menu-btn"><span class="menu-lines" aria-hidden="true"></span><span class="menu-label">Menü</span></button>
 </header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobil menü">
+    <a href="#mekan">Mekân</a>
+    <a href="#geceler">Geceler</a>
+    <a href="#konseptler">Konseptler</a>
+    <a href="#tasarim">Özel tasarım</a>
+    <a href="#paketler">Paketler</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#sss">Sık sorulanlar</a>
+    <a href="#rezervasyon">Rezervasyon</a>
+  </nav>
+  <a class="btn btn-dark" href="#" data-wa="Merhaba, Davetkar'da bir organizasyon için tarih sormak istiyorum."><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>WhatsApp’tan tarih sor</a>
+</div>
 
 <main>
   <section class="hero" aria-labelledby="hero-title">
@@ -129,6 +147,86 @@
     </article>
   </section>
 
+  <section class="concepts" id="konseptler" aria-labelledby="konsept-title">
+    <div class="concepts-head">
+      <h2 id="konsept-title">Konseptler <em>ve tasarımlar</em></h2>
+      <p>Her gece kendi sahnesiyle kurulur. Salonda hazırladığımız konseptlerden birini seçin ya da kendi temanızı getirin; renkleri ve fonu birlikte belirleyelim.</p>
+    </div>
+    <div class="concepts-grid">
+      <figure class="c1"><img src="images/kina-fon.jpg" alt="Bordo kadife perde, kırmızı güller ve gelin koltuğuyla kurulmuş kına sahnesi" loading="lazy" width="1800" height="1200" style="object-position:55% 50%"><figcaption><b>Bordo kadife kına</b><span>Kadife perde, kırmızı güller, gelin koltuğu</span></figcaption></figure>
+      <figure class="c2"><img src="images/konsept-fiyonk.jpg" alt="Dev beyaz saten fiyonklardan fon önünde nişanlı gelin" loading="lazy" width="960" height="1200"><figcaption><b>Beyaz fiyonk ve saten</b><span>Dev fiyonklu fon, madalyon sandalyeler</span></figcaption></figure>
+      <figure class="c3"><img src="images/konsept-ayna.jpg" alt="Kristal avize, ayna ve madalyon sandalyelerle kurulmuş klasik köşede çift" loading="lazy" width="1200" height="1548"><figcaption><b>Aynalı klasik köşe</b><span>Kristal avize, ayna, aplikler</span></figcaption></figure>
+      <figure class="c4"><img src="images/beren-enes-fon.jpg" alt="Çiftin isimleriyle hazırlanmış, kırmızı çiçekli nişan fonu önünde Beren ve Enes" loading="lazy" width="1350" height="1800"><figcaption><b>İsimli arka fon</b><span>Çiftin isimleri ve çiçek aranjmanları</span></figcaption></figure>
+      <figure class="c5"><img src="images/konsept-masa.jpg" alt="Beyaz sandalyeli, çiçekli davet masalarının yanında çift" loading="lazy" width="1200" height="1600"><figcaption><b>Beyaz davet masası</b><span>Avize altında çiçekli uzun masalar</span></figcaption></figure>
+      <figure class="c6"><img src="images/konsept-teras.jpg" alt="Açılır–kapanır terasta beyaz fon önünde sarılan çift" loading="lazy" width="1200" height="1500"><figcaption><b>Teras</b><span>Açılır–kapanır, yaz kış açık hava</span></figcaption></figure>
+    </div>
+    <a class="link" href="https://www.instagram.com/davetkarevent/" target="_blank" rel="noopener">Tüm konseptler Instagram’da</a>
+  </section>
+
+  <section class="design" id="tasarim" aria-labelledby="tasarim-title">
+    <figure class="design-img"><img src="images/detay-dis-cekim.jpg" alt="Köprüde el ele yürüyen çift, siyah beyaz dış çekim" loading="lazy" width="1200" height="1600"></figure>
+    <div class="design-body">
+      <h2 id="tasarim-title">Size özel <em>tasarım</em></h2>
+      <p class="design-lede">Masadan dekora, pastadan dış çekime kadar gecenizin her ayrıntısını sizinle birlikte seçiyoruz.</p>
+      <ul class="details" aria-label="Birlikte tasarladığımız detaylar">
+        <li><b>Renk ve tema</b><span>Gecenin rengini ve havasını siz seçin</span></li>
+        <li><b>Arka fon</b><span>İsimli, çiçekli ya da fiyonklu; temanıza göre</span></li>
+        <li><b>Çiçek aranjmanları</b><span>Fon, masa ve karşılama için</span></li>
+        <li><b>Karşılama masası</b><span>Misafirlerin ilk gördüğü köşe</span></li>
+        <li><b>Gelin koltuğu ve kına tepsisi</b><span>Kına gecesinin sahnesi</span></li>
+        <li><b>Pasta</b><span>Organizasyona dahil planlanır</span></li>
+        <li><b>Dış çekim</b><span>Gecenizle birlikte planlanır</span></li>
+        <li><b>After party</b><span>Gece bitmeden devam eder</span></li>
+      </ul>
+      <ol class="steps" aria-label="Nasıl ilerliyoruz">
+        <li><b>Tarihinizi sorun</b><span>Formu doldurun ya da WhatsApp’tan yazın; uygunluğu hemen konuşalım.</span></li>
+        <li><b>Temayı birlikte seçelim</b><span>Renk, fon, masa düzeni, pasta ve dış çekim planını netleştirelim.</span></li>
+        <li><b>Gece hazır</b><span>Salonu sizin için kuruyoruz; siz yalnızca misafirlerinizi ağırlayın.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="packages" id="paketler" aria-labelledby="paket-title">
+    <div class="packages-head">
+      <h2 id="paket-title">Paketlerimiz</h2>
+      <p>Her paket mekân dahil organizasyondur. Fiyat; tarihe, kişi sayısına ve seçtiğiniz detaylara göre belirlenir. Paketin yanındaki bağlantıdan WhatsApp’ta sorun, hazır mesajla açılsın.</p>
+    </div>
+    <ul class="pk-list">
+      <li class="pk">
+        <h3>Kına gecesi</h3>
+        <p>Bordo kadife fon, kırmızı güller, gelin koltuğu ve kına tepsisiyle kurulan sahne.</p>
+        <a class="link" href="#" data-wa="Merhaba, Davetkar'da kına gecesi paketi için fiyat ve tarih bilgisi almak istiyorum.">Fiyat sor</a>
+      </li>
+      <li class="pk">
+        <h3>Nişan ve söz</h3>
+        <p>Çiftin isimleriyle arka fon, çiçek aranjmanları, yüzük ve ilk dans için hazır salon.</p>
+        <a class="link" href="#" data-wa="Merhaba, Davetkar'da nişan / söz paketi için fiyat ve tarih bilgisi almak istiyorum.">Fiyat sor</a>
+      </li>
+      <li class="pk">
+        <h3>Kız isteme</h3>
+        <p>İki ailenin ilk buluşması için sakin, zarif bir düzen; oturma ve ikram önceden planlanır.</p>
+        <a class="link" href="#" data-wa="Merhaba, Davetkar'da kız isteme paketi için fiyat ve tarih bilgisi almak istiyorum.">Fiyat sor</a>
+      </li>
+      <li class="pk">
+        <h3>Doğum günü ve özel davet</h3>
+        <p>Temanıza göre dekor ve pasta; yaş günü ve özel kutlamalar için.</p>
+        <a class="link" href="#" data-wa="Merhaba, Davetkar'da doğum günü / özel davet paketi için fiyat ve tarih bilgisi almak istiyorum.">Fiyat sor</a>
+      </li>
+      <li class="pk">
+        <h3>After party</h3>
+        <p>Açılır–kapanır teras ve müzikle, gece bitmeden devam eden kutlama.</p>
+        <a class="link" href="#" data-wa="Merhaba, Davetkar'da after party için fiyat ve tarih bilgisi almak istiyorum.">Fiyat sor</a>
+      </li>
+    </ul>
+    <div class="pk-all">
+      <h3>Her pakette birlikte planlananlar</h3>
+      <ul>
+        <li>Kristal avizeli salon</li><li>Dekor ve arka fon</li><li>Karşılama masası</li><li>Pasta</li><li>Dış çekim planı</li><li>Kapalı otopark</li>
+      </ul>
+      <p class="pk-kt">Fotoğraf ve video: <a href="https://www.instagram.com/ktmediatr/" target="_blank" rel="noopener">KT Media</a> ile Davetkar’a özel avantajlar.</p>
+    </div>
+  </section>
+
   <section class="gallery" id="galeri" aria-labelledby="galeri-title">
     <div class="gallery-head">
       <h2 id="galeri-title">Davetkar’da geçen geceler</h2>
@@ -141,6 +239,20 @@
       <figure class="g4"><img src="images/kt-salon-dans.jpg" alt="Fiyonklu fon önünde dans eden çift" loading="lazy" width="1413" height="1800"></figure>
       <figure class="g5"><img src="images/nisan-logo.jpg" alt="Davetkar logolu duvar önünde gelin" loading="lazy" width="1350" height="1800"></figure>
       <figure class="g6"><img src="images/kt-salon-sarilma.jpg" alt="Avizeli salonda fiyonklu fon önünde sarılan nişanlı çift" loading="lazy" width="1299" height="1800"></figure>
+    </div>
+  </section>
+
+  <section class="faq" id="sss" aria-labelledby="sss-title">
+    <h2 id="sss-title">Sık sorulanlar</h2>
+    <div class="faq-list">
+      <details><summary>Davetkar nerede?</summary><p>Bornova’da, MyVia 414’te. Misafirleriniz için kapalı otopark var. <a href="https://www.google.com/maps/search/?api=1&amp;query=MyVia+414+Bornova+%C4%B0zmir" target="_blank" rel="noopener">Haritada açın</a>.</p></details>
+      <details><summary>Hangi organizasyonları yapıyorsunuz?</summary><p>Kız isteme, söz, nişan, kına gecesi, doğum günü, özel davet ve after party. Hepsi mekân dahil organizasyondur.</p></details>
+      <details><summary>Fiyatlar ne kadar?</summary><p>Fiyat; tarihe, kişi sayısına ve seçtiğiniz pakete göre değişir. Tarihinizi ve kişi sayınızı WhatsApp’tan yazın, size net fiyat verelim.</p></details>
+      <details><summary>Salon kaç kişilik?</summary><p>Tahmini kişi sayınızı formda belirtin; salon düzenini buna göre birlikte planlayalım. Kapasiteyi WhatsApp’tan sorabilirsiniz.</p></details>
+      <details><summary>Dekoru ve temayı kendimiz seçebilir miyiz?</summary><p>Evet. Dekor ve arka fon temanıza göre hazırlanır; renk, çiçek, masa düzeni ve pastayı birlikte seçiyoruz.</p></details>
+      <details><summary>Fotoğraf ve video çekimi var mı?</summary><p>Dış çekim organizasyona dahil planlanır. Fotoğraf ve video için <a href="https://www.instagram.com/ktmediatr/" target="_blank" rel="noopener">KT Media</a> ile Davetkar’a özel avantajlar var.</p></details>
+      <details><summary>Terası kullanabilir miyiz?</summary><p>Evet. Açılır–kapanır terasımız yaz kış açık havaya açılır; after party ve dış çekim için de kullanılır.</p></details>
+      <details><summary>Rezervasyon nasıl yapılır?</summary><p>Aşağıdaki formu doldurun; mesajınız WhatsApp’ta hazır açılır. Tarih uygunluğu, fiyat ve detayları oradan konuşuruz.</p></details>
     </div>
   </section>
 
@@ -191,6 +303,7 @@
 
 <footer class="foot">
   <div class="foot-mark"><span class="mark-script">davetkar</span><span class="mark-sub">Event &amp; More</span></div>
+  <nav class="foot-nav" aria-label="Site haritası"><a href="#mekan">Mekân</a><a href="#konseptler">Konseptler</a><a href="#tasarim">Özel tasarım</a><a href="#paketler">Paketler</a><a href="#galeri">Galeri</a><a href="#sss">SSS</a><a href="#rezervasyon">Rezervasyon</a></nav>
   <p>MyVia 414, Bornova / İzmir · <a href="https://wa.me/905057924683" target="_blank" rel="noopener">0505 792 46 83</a> · <a href="https://www.instagram.com/davetkarevent/" target="_blank" rel="noopener">Instagram</a></p>
   <p class="foot-small">© <span id="year">2026</span> Davetkar Event &amp; More</p>
 </footer>

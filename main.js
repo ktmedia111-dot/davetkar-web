@@ -63,6 +63,21 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // Mobil menü: açılır, bir bağlantıya dokunulunca ya da Esc ile kapanır
+  var menuBtn = document.getElementById('menu-btn');
+  var menu = document.getElementById('menu');
+  var setMenu = function (open) {
+    menu.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.querySelector('.menu-label').textContent = open ? 'Menüyü kapat' : 'Menü';
+    document.documentElement.classList.toggle('menu-open', open);
+    if (open) { var first = menu.querySelector('a'); if (first) first.focus(); }
+  };
+  menuBtn.addEventListener('click', function () { setMenu(menu.hidden); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); menuBtn.focus(); } });
+  window.matchMedia('(min-width: 901px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
+
   // İlk açılış: "davetkar" el yazısıyla yazılır, sonra kaybolur (oturumda bir kez)
   var root = document.documentElement;
   var splash = document.getElementById('splash');
